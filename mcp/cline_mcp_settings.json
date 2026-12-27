@@ -1,0 +1,51 @@
+﻿{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "<your-desktop-folder>",
+        "<your-documents-folder>"
+      ],
+      "disabled": false,
+      "alwaysAllow": []
+    },
+    "git": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-git",
+        "--repository",
+        "."
+      ],
+      "disabled": false,
+      "alwaysAllow": []
+    },
+    "poyrazai-websearch": {
+      "command": "python",
+      "args": [
+        "mcp/duckduckgo_mcp.py"
+      ],
+      "disabled": false,
+      "alwaysAllow": ["web_search", "fetch_url"]
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ],
+      "disabled": false,
+      "alwaysAllow": []
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "disabled": false,
+      "alwaysAllow": []
+    }
+  }
+}

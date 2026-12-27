@@ -1,0 +1,41 @@
+# PoyrazAI V2 — Python Bağımlılıkları
+# pip install -r requirements.txt
+
+# ─── LangGraph & LangChain (Otonom Ajan Çekirdeği) ───────────────────────────
+langgraph>=1.2.0
+langchain>=0.3.0
+langchain-core>=1.6.0
+langchain-ollama>=1.1.0
+langchain-text-splitters>=0.3.0
+
+# ─── Web Arayüzü ─────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ─── API Sunucusu (Mobil Hub) ────────────────────────────────────────────────
+fastapi>=0.110.0
+uvicorn>=0.29.0
+
+# ─── Terminal Arayüzü (Poyraz-CLI) ───────────────────────────────────────────
+rich>=13.7.0
+prompt_toolkit>=3.0.43
+qrcode>=7.4.2
+
+# ─── Araçlar & Yardımcılar ───────────────────────────────────────────────────
+duckduckgo-search>=6.0.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+psutil>=5.9.0
+
+# ─── Code Intelligence (code_intel/) ─────────────────────────────────────────
+tree-sitter-language-pack>=0.13.0
+
+# ─── RAG / MCP (opsiyonel alt sistemler) ─────────────────────────────────────
+chromadb>=1.5.0
+mcp>=2.0.0
+
+# ─── Test ────────────────────────────────────────────────────────────────────
+pytest>=9.0.0
+
+# ─── Opsiyonel (Ses / Görsel) ────────────────────────────────────────────────
+# SpeechRecognition>=3.10.0
+# Pillow>=10.0.0

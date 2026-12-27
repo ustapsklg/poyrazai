@@ -1,0 +1,44 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and histories
+*.log
+.aider*
+.poyraz_snapshots/
+.poyraz_skills/
+
+# Databases and indexes (regenerated locally)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+.code_intel.db
+rag/chroma_db/
+rag/file_hashes.json
+
+# Local application data
+open-webui-data/
+.poyraz_uploads/
+.poyraz_todo.md
+
+# Models and third-party binaries (download separately, see README)
+models/*.gguf
+llama_cpp/*
+!llama_cpp/.gitkeep
+
+# Python build artifacts and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Node artifacts
+node_modules/

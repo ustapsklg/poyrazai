@@ -1,0 +1,32 @@
+# PoyrazAI — Klasör Odaklı & Güvenli Çalışma Rehberi
+
+## 🎯 Bir Klasör Üzerinde Nasıl Çalışılır?
+
+PoyrazAI'ye hedef bir klasör vermek için 2 yöntem var:
+
+### Yöntem 1: VS Code ile Doğrudan Proje Klasörünü Açmak (En Kolay & En Doğal Yol)
+1. VS Code'u açın: **File > Open Folder...** (Klasör Aç) diyerek üzerinde çalışmak istediğiniz klasörü seçin (Örn: `C:\Projelerim\E-Ticaret`).
+2. Sol menüdeki **Cline** panelini açın.
+3. Cline otomatik olarak bu klasörü **Workspace (Çalışma Alanı)** olarak tanır.
+4. Modele sadece ne yapmak istediğinizi söyleyin (Örn: *"Bu projeye login endpointi ekle"*).
+5. PoyrazAI sadece ve sadece bu açık klasördeki dosyaları okur ve değiştirir.
+
+---
+
+### Yöntem 2: Open-WebUI veya Sohbette Klasör Belirtmek
+1. Sohbette açıkça klasör yolunu verin:
+   *"Şu an `C:\path\to\your\project` üzerinde çalışıyoruz. Tüm dosyaları buraya oluştur."*
+2. PoyrazAI sistem kuralları gereği bu yolun dışına çıkamaz.
+
+---
+
+## 🔒 Güvenlik & İzin Mekanizması Nasıl Çalışır?
+
+1. **Sistem Prompt Koruması (Prompt Level):**
+   - Modele sıkı güvenlik kuralı tanımlandı: Belirtilen klasör dışından bir şey gerektiğinde (örneğin başka bir yerdeki bir config veya dosya), işlem yapmadan önce sana:
+     > *"Şu klasördeki `X` dosyasına erişmem gerekiyor çünkü Y. İzin veriyor musun?"*
+     şeklinde soru soracaktır.
+
+2. **Cline Arayüz Onayı (IDE Level):**
+   - Cline'da her dosya değişikliği veya terminal komutu ekranın altında bir butonla ("Approve / Reject") onayına sunulur.
+   - Sen onaylamadığın sürece hiçbir dosya kaydedilmez veya komut çalıştırılmaz.
